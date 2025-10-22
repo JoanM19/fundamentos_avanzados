@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DtosApi", "DtosApi", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TopLevelStatements", "TopLevelStatements", "{F076C25B-405E-478D-B713-BF2C5F509715}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "GloblaUsing", "GloblaUsing", "{7FD71A46-3AFB-42B8-9858-3498C454311B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Refactorizacion", "Refactorizacion", "{CA33EDC1-5800-40CD-A623-79F3C1AC985D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TopLevel", "TopLevel\TopLevel.csproj", "{200EAFE4-18EC-42AA-B6EE-B4A927571834}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tarea3", "Tarea3\Tarea3.csproj", "{F0655C41-8543-429E-85B6-BE33F3BE8428}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModelosDtos", "ModelosDtos\ModelosDtos.csproj", "{4461E901-2FE6-4335-8D8A-1CC13D565527}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Refact", "Refact\Refact.csproj", "{422012C1-F18E-4831-ABFC-22BB0900075A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{200EAFE4-18EC-42AA-B6EE-B4A927571834}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{200EAFE4-18EC-42AA-B6EE-B4A927571834}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{200EAFE4-18EC-42AA-B6EE-B4A927571834}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{200EAFE4-18EC-42AA-B6EE-B4A927571834}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0655C41-8543-429E-85B6-BE33F3BE8428}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0655C41-8543-429E-85B6-BE33F3BE8428}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0655C41-8543-429E-85B6-BE33F3BE8428}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0655C41-8543-429E-85B6-BE33F3BE8428}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4461E901-2FE6-4335-8D8A-1CC13D565527}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4461E901-2FE6-4335-8D8A-1CC13D565527}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4461E901-2FE6-4335-8D8A-1CC13D565527}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4461E901-2FE6-4335-8D8A-1CC13D565527}.Release|Any CPU.Build.0 = Release|Any CPU
+		{422012C1-F18E-4831-ABFC-22BB0900075A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{422012C1-F18E-4831-ABFC-22BB0900075A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{422012C1-F18E-4831-ABFC-22BB0900075A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{422012C1-F18E-4831-ABFC-22BB0900075A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{200EAFE4-18EC-42AA-B6EE-B4A927571834} = {F076C25B-405E-478D-B713-BF2C5F509715}
+		{F0655C41-8543-429E-85B6-BE33F3BE8428} = {7FD71A46-3AFB-42B8-9858-3498C454311B}
+		{4461E901-2FE6-4335-8D8A-1CC13D565527} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{422012C1-F18E-4831-ABFC-22BB0900075A} = {CA33EDC1-5800-40CD-A623-79F3C1AC985D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B420D381-212A-4D1C-B8F6-285C3A6D5372}
+	EndGlobalSection
+EndGlobal
